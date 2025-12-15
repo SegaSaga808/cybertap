@@ -15,6 +15,19 @@ import { z } from "zod";
 const emailSchema = z.string().email("Invalid email address");
 const passwordSchema = z.string().min(6, "Password must be at least 6 characters");
 
+const isValidEmailFormat = (value: string) => {
+  const atIndex = value.indexOf("@");
+  if (atIndex <= 0) return false;
+
+  const domainPart = value.slice(atIndex + 1);
+  const domainSegments = domainPart.split(".");
+
+  if (domainSegments.length < 2) return false;
+  if (!domainSegments[0] || !domainSegments[1]) return false;
+
+  return true;
+};
+
 const Auth = () => {
   const navigate = useNavigate();
   const { t } = useTranslation();
@@ -33,6 +46,28 @@ const Auth = () => {
   const [signupEmail, setSignupEmail] = useState("");
   const [signupPassword, setSignupPassword] = useState("");
   const [signupConfirmPassword, setSignupConfirmPassword] = useState("");
+  const [signupEmailValid, setSignupEmailValid] = useState<boolean | null>(null);
+  const [signupSubmitError, setSignupSubmitError] = useState<string | null>(null);
+
+  const passwordChecks = {
+    length: signupPassword.length >= 6,
+    upper: /[A-Z]/.test(signupPassword),
+    lower: /[a-z]/.test(signupPassword),
+    number: /[0-9]/.test(signupPassword),
+    symbol: /[^A-Za-z0-9]/.test(signupPassword),
+  };
+
+  const allPasswordRequirementsMet = Object.values(passwordChecks).every(Boolean);
+
+  const passwordsMatch =
+    signupPassword !== "" &&
+    signupConfirmPassword !== "" &&
+    signupPassword === signupConfirmPassword;
+
+  const showPasswordMismatch =
+    signupPassword !== "" &&
+    signupConfirmPassword !== "" &&
+    signupPassword !== signupConfirmPassword;
 
   // Redirect if already logged in - AuthContext will handle admin check
   useEffect(() => {
@@ -89,13 +124,21 @@ const Auth = () => {
 
   const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();
-    
-    if (signupPassword !== signupConfirmPassword) {
-      toast({
-        title: "Error",
-        description: "Passwords do not match!",
-        variant: "destructive",
-      });
+
+    setSignupSubmitError(null);
+
+    const emailIsValid = isValidEmailFormat(signupEmail);
+    const allFieldsFilled =
+      signupFirstName &&
+      signupLastName &&
+      signupEmail &&
+      signupPassword &&
+      signupConfirmPassword;
+
+    if (!allFieldsFilled || !emailIsValid || !allPasswordRequirementsMet || signupPassword !== signupConfirmPassword) {
+      setSignupSubmitError(
+        "Please fill in all required details and ensure your email and password meet the requirements."
+      );
       return;
     }
     
@@ -222,7 +265,10 @@ const Auth = () => {
                       type="text"
                       placeholder="John"
                       value={signupFirstName}
-                      onChange={(e) => setSignupFirstName(e.target.value)}
+                      onChange={(e) => {
+                        setSignupFirstName(e.target.value);
+                        setSignupSubmitError(null);
+                      }}
                       required
                     />
                   </div>
@@ -233,7 +279,10 @@ const Auth = () => {
                       type="text"
                       placeholder="Doe"
                       value={signupLastName}
-                      onChange={(e) => setSignupLastName(e.target.value)}
+                      onChange={(e) => {
+                        setSignupLastName(e.target.value);
+                        setSignupSubmitError(null);
+                      }}
                       required
                     />
                   </div>
@@ -249,10 +298,28 @@ const Auth = () => {
                       placeholder="name@example.com"
                       className="pl-9"
                       value={signupEmail}
-                      onChange={(e) => setSignupEmail(e.target.value)}
+                      onChange={(e) => {
+                        const value = e.target.value;
+                        setSignupEmail(value);
+                        setSignupSubmitError(null);
+
+                        if (!value) {
+                          setSignupEmailValid(null);
+                        } else {
+                          setSignupEmailValid(isValidEmailFormat(value));
+                        }
+                      }}
                       required
                     />
                   </div>
+                  {signupEmail && signupEmailValid === false && (
+                    <p className="mt-1 text-xs text-red-500">
+                      Please enter a valid email with '@' and a domain (e.g., gmail.com).
+                    </p>
+                  )}
+                  {signupEmail && signupEmailValid === true && (
+                    <p className="mt-1 text-xs text-green-600">Email looks good.</p>
+                  )}
                 </div>
 
                 <div className="space-y-2">
@@ -265,7 +332,10 @@ const Auth = () => {
                       placeholder="••••••••"
                       className="pl-9 pr-9"
                       value={signupPassword}
-                      onChange={(e) => setSignupPassword(e.target.value)}
+                      onChange={(e) => {
+                        setSignupPassword(e.target.value);
+                        setSignupSubmitError(null);
+                      }}
                       required
                       minLength={6}
                     />
@@ -277,6 +347,31 @@ const Auth = () => {
                       {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                     </button>
                   </div>
+                  {signupPassword && (
+                    <div className="mt-1 text-xs">
+                      {allPasswordRequirementsMet ? (
+                        <p className="text-green-600">Password is strong.</p>
+                      ) : (
+                        <ul className="space-y-1">
+                          <li className={passwordChecks.length ? "text-green-600" : "text-red-500"}>
+                            Minimum 6 characters
+                          </li>
+                          <li className={passwordChecks.upper ? "text-green-600" : "text-red-500"}>
+                            At least 1 uppercase letter
+                          </li>
+                          <li className={passwordChecks.lower ? "text-green-600" : "text-red-500"}>
+                            At least 1 lowercase letter
+                          </li>
+                          <li className={passwordChecks.number ? "text-green-600" : "text-red-500"}>
+                            At least 1 number
+                          </li>
+                          <li className={passwordChecks.symbol ? "text-green-600" : "text-red-500"}>
+                            At least 1 symbol
+                          </li>
+                        </ul>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 <div className="space-y-2">
@@ -289,15 +384,27 @@ const Auth = () => {
                       placeholder="••••••••"
                       className="pl-9"
                       value={signupConfirmPassword}
-                      onChange={(e) => setSignupConfirmPassword(e.target.value)}
+                      onChange={(e) => {
+                        setSignupConfirmPassword(e.target.value);
+                        setSignupSubmitError(null);
+                      }}
                       required
                     />
                   </div>
+                  {showPasswordMismatch && (
+                    <p className="mt-1 text-xs text-red-500">Passwords do not match.</p>
+                  )}
+                  {passwordsMatch && (
+                    <p className="mt-1 text-xs text-green-600">Passwords match.</p>
+                  )}
                 </div>
 
                 <Button type="submit" className="w-full" disabled={isLoading}>
                   {isLoading ? t('auth.creatingAccount') : t('auth.signup')}
                 </Button>
+                {signupSubmitError && (
+                  <p className="mt-2 text-xs text-red-500 text-center">{signupSubmitError}</p>
+                )}
               </form>
             </TabsContent>
           </Tabs>
