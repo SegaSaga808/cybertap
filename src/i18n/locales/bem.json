@@ -1,0 +1,320 @@
+{
+  "nav": {
+    "home": "Ng'anda",
+    "learn": "Sambilila",
+    "report": "Pepa",
+    "about": "Ifyakutweba",
+    "reportIncident": "Pepa Ichitike",
+    "selectLanguage": "Sala Ululimi"
+  },
+  "languages": {
+    "en": "Ichingeleshi",
+    "bem": "Ichibemba",
+    "nya": "Ichinyanja",
+    "toi": "Ichitonga"
+  },
+  "hero": {
+    "title": "Pepani Ububi bwa pa Intaneti mu Zambia",
+    "subtitle": "Ishiwi lyenu liletungulula mu kuwina ububi bwa pa intaneti. Pepani ifyalatikila mu chitendele no kumfishibaika.",
+    "reportNow": "Pepa Nomba",
+    "learnMore": "Sambilileni Ukucila",
+    "stats": {
+      "incidents": "Ifyalatikila Fyapepwa",
+      "awareness": "Ukwishiba",
+      "response": "Inshita ya Kuyanika"
+    }
+  },
+  "whyReport": {
+    "title": "Nshiku Mulepepa Ububi bwa pa Intaneti?",
+    "subtitle": "Ukupepa kwenu kuletungulula mu kulwisha ububi bwa pa intaneti",
+    "protectOthers": {
+      "title": "Sangani Abene",
+      "description": "Ukupepa kwenu kulatungulula ukupilibula ababi ukubomfya abene kabili kulebomba ifingeni ifyakutendeka fya pa intaneti ku bantu bonse ba mu Zambia."
+    },
+    "trackPatterns": {
+      "title": "Mukonkeni Imyendele",
+      "description": "Ifyalatikila ifyapepwa filekonkesha abafilabombela ukwishiba imyendele ya busansu, kukonka ama network ya babubi no kupeleka ifingeni ku mafunde yalefwaikwa."
+    },
+    "strengthenLaws": {
+      "title": "Shikisheni Imitelo",
+      "description": "Ifyakusambilila ukufuma ku ma report filetontonkanya ukupangila imitelo no kushikisha imiteto ya ku Zambia ya cyber security."
+    }
+  },
+  "cybercrimeTypes": {
+    "title": "Inshiku sha Busansu bwa pa Intaneti",
+    "subtitle": "Ishiba ububibi ukwikinga",
+    "onlineScams": {
+      "title": "Ububi bwa pa Intaneti",
+      "description": "Ifyabupushi ukufuma mu ma email, social media, nangu ama website ya bupushi yalefwaikwa ukwiba indalama nangu ifyakwishiba."
+    },
+    "identityTheft": {
+      "title": "Ukwiba Ubwine",
+      "description": "Ukubomfya ifyenu fyakwishiba ukubomba ububi ukuti mwibwapo."
+    },
+    "cyberBullying": {
+      "title": "Ubushimbe bwa pa Intaneti",
+      "description": "Ukubomfya ama platform ya pa intaneti ukubushimba, ukufumya no kutekesha abantu, ukubabomfya kutekwa."
+    },
+    "dataBreaches": {
+      "title": "Ukwingila mu Fyakwishiba",
+      "description": "Ukwingila mu fyakwishiba ukupilibula chilolesha mu ma organization nangu mu ma device yenu."
+    },
+    "mobileMoneyFraud": {
+      "title": "Ububi bwa Mobile Money",
+      "description": "Ububi ubwikosesha ama mobile money service nga Airtel Money na MTN, ukubikako ama fake transaction na SIM swap."
+    },
+    "socialMediaFraud": {
+      "title": "Ububi bwa Social Media",
+      "description": "Ububi bwa pa ma platform nga Facebook na WhatsApp, ukubikako ukwikala abene no kufwaikwa kwa ma investment ya bupushi."
+    }
+  },
+  "quickActions": {
+    "title": "Bombeni Nomba",
+    "subtitle": "Nga mwalikwata nangu nga mulefwaya ukusambilila ukucila, tuli pano ukubafwa",
+    "victimized": {
+      "title": "Ndalikwatwa",
+      "description": "Pepani ichitike cha busansu bwa pa intaneti nomba no kupata ubufwilisho",
+      "button": "Pepa Nomba"
+    },
+    "learnProtect": {
+      "title": "Sambilileni no Kwikinga",
+      "description": "Pateni ifyakusambilila no kutangulula",
+      "button": "Sambilileni Ukucila"
+    }
+  },
+  "emergency": {
+    "title": "Emyangalala?",
+    "description": "Nga muli mu bwafya, ninshi iteeni abafilabombela ba mu falo",
+    "button": "Iteni 999 Nomba"
+  },
+  "education": {
+    "title": "Senteri ya Kusambilila Ububi bwa pa Intaneti",
+    "subtitle": "Sambilileni ukwikinga ukufuma ku ububibi bwa pa intaneti no kutendeka pa intaneti",
+    "tabs": {
+      "prevention": "Ifyakulanganya",
+      "types": "Inshiku sha Busansu",
+      "rights": "Amalelo Yenu"
+    },
+    "prevention": {
+      "title": "Ukwikinga pa Intaneti",
+      "subtitle": "Konkeleni ifi fyakubomba ukuti mutendeke",
+      "strongPasswords": {
+        "title": "Bomfyeni Ama Password Yalekosa",
+        "description": "Pangeni ama password yafyaula pa ma account yonse ukubomfya amanukubala, inamba na fishimbi. Tontonkanyeni ukubomfya password manager."
+      },
+      "twoFactor": {
+        "title": "Bemfyeni Two-Factor Authentication",
+        "description": "Ongeleleni ichingeni chingine ku ma account yenu ukwikako ukusuminisha ukubili."
+      },
+      "verifyLinks": {
+        "title": "Litesheni Ukufye Muletasha",
+        "description": "Pangeni attention ku ma link ya kubulaya mu ma email, messages, nangu social media. Litesheni umuletumisha ukufye muletasha."
+      },
+      "updateSoftware": {
+        "title": "Koleni Software Yamupepa",
+        "description": "Koleni ama device yenu, ama app na antivirus software mu mupepa ukwikinga ukufuma ku ububibi bwakale."
+      },
+      "secureMoney": {
+        "title": "Sangeni Mobile Money Yenu",
+        "description": "Tamupeeni munobe PIN nangu OTP codes. Bomfyeni biometric authentication nga yakwikala."
+      },
+      "publicWifi": {
+        "title": "Ipangeni Chisuma pa Public Wi-Fi",
+        "description": "Emeni ukwingila mu ma account yalefwaikwa pa ma network ya bantu bonse. Bomfyeni VPN nga kwalefwaikwa."
+      },
+      "warningTitle": "Ifishimbi fya Chitekelesho",
+      "warningDescription": "Ipangeni chisuma ku ma email ya password reset yatalipangililwa, ifyochitika fya kubulaya mu account, nangu ama messages yalefwaya ukuti mubomba kanthu mu mupepa."
+    },
+    "types": {
+      "mobileMoney": {
+        "title": "Ububi bwa Mobile Money",
+        "description": "Ababubi balebomfya imyendele ishili ukwiba ukufuma ku ma mobile money account:",
+        "tactics": [
+          "Ama SIM swap attack ukwipata control ya namba yenu",
+          "Aba mobile money agents ba bupushi",
+          "Social engineering ukubapusanyisha ukupeana ama PIN",
+          "Ama phishing messages yalikala nga yakufuma ku aba mobile money providers"
+        ]
+      },
+      "phishing": {
+        "title": "Ama Phishing Attacks",
+        "description": "Phishing kulatungululafye ama messages ya bupushi yalefwaikwa ukwiba ifyenu fyakwishiba:",
+        "tactics": [
+          "Ama email ya bupushi ukufuma ku ma bank yalikosa ifyakwishiba fya account",
+          "Ama SMS messages na ma link ya kubulaya",
+          "Ama website ya bupushi yalikala nga ya chitendele",
+          "Ama messages ya mupepa yalikosa ifyafyapilibikila fya account"
+        ]
+      },
+      "onlineScams": {
+        "title": "Ububi bwa pa Intaneti",
+        "description": "Ububi bwakatetela bwikosa abantu ba mu Zambia:",
+        "tactics": [
+          "Ama investment ya bupushi yalilaywa indalama ishiingi",
+          "Ama romance scams pa ma dating platforms",
+          "Ama employment scams yalikosa indalama ukufye mukose incito",
+          "Ama lottery nangu ama prize ya bupushi"
+        ]
+      },
+      "identityTheft": {
+        "title": "Ukwiba Ubwine",
+        "description": "Ababubi balebiba ifyakwishiba ukubomba:",
+        "tactics": [
+          "Ukupangila ama account ya bupushi mu izina lyenu",
+          "Ukukosa ama loan nangu ama credit card",
+          "Ukwingila mu ma account yenu yalekwikala",
+          "Ukubomba ububi ukubomfya izina lyenu"
+        ]
+      }
+    },
+    "rights": {
+      "legalFramework": "Umuteko",
+      "legalSubtitle": "Amalelo yenu mu miteto ya ku Zambia ya cyber security",
+      "cyberSecurityAct": {
+        "title": "Cyber Security Act No. 3 of 2025",
+        "description": "Uyu muteko ulapanga Zambia Cyber Security Agency kabili ulepeela umuteko wakusanga ifyakwikingila ifingeni, ukukonka ububibi bwa pa intaneti no kupanganya ifyalefwaikwa mu nkoko."
+      },
+      "cyberCrimesAct": {
+        "title": "Cyber Crimes Act No. 4 of 2025",
+        "description": "Uyu muteko ulapanga ububi bwafyaula bwa pa intaneti bube busansu ukubikako ukwingila mu fyakwishiba ukupilibula chilolesha, ububi bwa cyber, ukwiba ubwine, ubushimbe bwa pa intaneti na kupusanya abana pa intaneti."
+      },
+      "victimRights": "Amalelo Yenu Nga Mwalikwatwa",
+      "rightToReport": {
+        "title": "Ilelo Lyakupepa",
+        "description": "Mwali na ilelo lyakupepa ichitike chonse cha busansu bwa pa intaneti ku bafilabombela ukupilibula ukutekwa."
+      },
+      "rightToPrivacy": {
+        "title": "Ilelo lya Privacy",
+        "description": "Ifyenu fyakwishiba na ubwine bwenu finakonkwa mu nshita ya kukonka."
+      },
+      "rightToProtection": {
+        "title": "Ilelo lyakukonkwa",
+        "description": "Abafilabombela balabomba ukubakonga ukufuma mu kubipwa ukucila."
+      },
+      "rightToInformation": {
+        "title": "Ilelo lya Fyakwishiba",
+        "description": "Mwali na ilelo lyakwishiba ukufyochitika mu mulandu wenu."
+      },
+      "needHelpTitle": "Mulefwaya Ubufwilisho?",
+      "needHelpDescription": "Nga mwalikwatwa na busansu bwa pa intaneti, pepeni nomba ukufumya mu chitendele chetu cha kupepa. Ukwangusha mupepa, iyo nshila yalekwafye abafilabombela ukukonka no kupilibula ifyafyenga ukucila."
+    }
+  },
+  "report": {
+    "title": "Pepani Ichitike cha Busansu bwa pa Intaneti",
+    "subtitle": "Ukupepa kwenu kulatungulula ukusanga abene no kuleta ababubi ku chilango",
+    "alertDescription": "Ama report yonse yalengenwa kabili yalesalwa mu chitendele. Mulebalekafye ukubikala kumfishibaika. Nga muli mu bwafya, iteeni abafilabombela ba mu falo nomba ku 999.",
+    "formTitle": "Iform ya Kupepa Ichitike",
+    "formSubtitle": "Mupateleni ifyakusambilila fyonse ifyalefwaikwa ukututungulula kukonka",
+    "anonymous": "Pepani kumfishibaika (ubwine bwenu bulekonkwa)",
+    "yourInformation": "Ifyenu Fyakwishiba",
+    "fullName": "Izina Lyonse",
+    "email": "Email Address",
+    "phone": "Namba ya Phone",
+    "nrc": "Namba ya NRC (Nga Mulefwaya)",
+    "crimeType": "Inshiku sha Busansu bwa pa Intaneti",
+    "selectCrimeType": "Saleni inshiku sha busansu",
+    "incidentDate": "Ubushiku Bwachitike",
+    "location": "Inkaka (Mulenenga nangu Itauni)",
+    "description": "Ukwipepela Ukupepa",
+    "descriptionPlaceholder": "Mupepeleni ifyo fyachitike, ukubikako ubushiku, inshita na fyonse fyalefwaikwa...",
+    "financialLoss": "Indalama Yasangika (Nga Kwali)",
+    "suspectInfo": "Ifyakwishiba fya Umukalamba (Nga Mwishiba)",
+    "suspectPlaceholder": "Ama phone number, ama username, ama email address, nangu ifyakwishiba fyonse...",
+    "evidence": "Ifipepela (Ama Screenshot, Ama Documents)",
+    "uploadText": "Tasheni ukupeeka nangu mubwinike no kubeeka",
+    "uploadSubtext": "PNG, JPG, PDF ukufika ku 10MB",
+    "previousReport": "Mwalepepako ku kumwi abafilabombela?",
+    "selectOption": "Saleni ichipatuluka",
+    "submitButton": "Tumeni Report mu Chitendele",
+    "disclaimer": "Ukutumapo uyu report, mulesuminisha ukuti ifyakwishiba fyapeelwa fili fya chitine pa bulefwaya.",
+    "crimeTypes": {
+      "mobileFraud": "Ububi bwa Mobile Money",
+      "phishing": "Phishing Attack",
+      "identityTheft": "Ukwiba Ubwine",
+      "cyberbullying": "Ubushimbe bwa pa Intaneti",
+      "dataBreach": "Ukwingila mu Fyakwishiba",
+      "onlineScam": "Ububi bwa pa Intaneti",
+      "hacking": "Hacking/Ukwingila Ukupilibula Chilolesha",
+      "other": "Ifingine"
+    },
+    "previousReportOptions": {
+      "no": "Awe",
+      "police": "Ee - Police",
+      "zicta": "Ee - ZICTA",
+      "bank": "Ee - Bank/Financial Institution",
+      "other": "Ee - Ifingine"
+    }
+  },
+  "about": {
+    "title": "Aatweebo CYBER-TAP",
+    "subtitle": "Cybercrime Awareness and Reporting Application ya ku Zambia",
+    "mission": "Ichipumbwa Chetu",
+    "missionDescription": "Ukupeela abantu ba mu Zambia ifyakwishiba na ama tool yakwikingila ukufuma ku busansu bwa pa intaneti ukupeela na platform yakutendeka, yakwikala yakupepa ifyalatikila no kutungulula abafilabombela ukuyanika mu mupepa.",
+    "whatIsCyberTap": "CYBER-TAP Cini?",
+    "description1": "CYBER-TAP e platform ya pa digital yalefwaikwa ukulwisya ububibi bwali kukulila bwa pa intaneti mu Zambia. Na ma mobile money service, social media, online banking na e-commerce yalikula, abantu ba mu Zambia balebombwa ukufumya ku ububibi bwa pa intaneti nga phishing, ukwiba ubwine, ububi bwa mobile money na ubushimbe bwa pa intaneti.",
+    "description2": "Platform yetu ilepanganya pakati ka bantu na bafilabombela ba busansu bwa pa intaneti ukupeela ifyakusambilila, imyendele yakutendeka yakupepa na ukupanganya na ZICTA na abafilabombela.",
+    "keyFeatures": "Ifipumbwa Ifyakatali",
+    "features": {
+      "secureReporting": {
+        "title": "Chitendele cha Kupepa",
+        "description": "Tumeni ama report ya busansu bwa pa intaneti mu chitendele ukubikala kumfishibaika. Ama report yonse yalengenwa kabili yalesalwa mu chitendele."
+      },
+      "educational": {
+        "title": "Ifyakusambilila",
+        "description": "Pateni ifyakusambilila fyakupepa ukubikako inshiku shafyaula sha busansu bwa pa intaneti, ifyakulanganya na ifyakubomba ukuti mutendeke."
+      },
+      "availability": {
+        "title": "Yakwikala 24/7",
+        "description": "Pepani ifyalatikila no kupata ifyakusambilila mu nshita yonse, kuli kwakonse ukufumya mu ma platform yetu ya mobile na web."
+      },
+      "integration": {
+        "title": "Ukupanganya na Bafilabombela",
+        "description": "Ukupanganya direkti na ZICTA, Zambia Cyber Security Agency na abafilabombela ukubomba ifyafye no kukonka."
+      }
+    },
+    "legalFramework": "Umuteko",
+    "legalSubtitle": "CYBER-TAP ilebomba mu kutabila imiteto ya ku Zambia ya cyber security",
+    "cyberSecurityAct": {
+      "title": "Cyber Security Act No. 3 of 2025",
+      "description": "Uyu muteko ulapanga Zambia Cyber Security Agency kabili ulepeela umuteko wakunengi wakusanga ifyakwikingila ifingeni, ukukonka ububibi bwa pa intaneti no kupanganya ifyalefwaikwa mu nkoko."
+    },
+    "cyberCrimesAct": {
+      "title": "Cyber Crimes Act No. 4 of 2025",
+      "description": "Uyu muteko ulapanga ububi bwafyaula bwa pa digital bube busansu ukubikako ukwingila mu fyakwishiba ukupilibula chilolesha, cyber extortion, ububi bwalefumya ku muntu, ubushimbe bwa pa intaneti na kupusanya abana pa intaneti."
+    },
+    "partners": "Aba Tulabomba Nabo",
+    "partnersDescription": "CYBER-TAP ilebomba na bafilabombela bakatali ukulwisya busansu bwa pa intaneti mu Zambia",
+    "zicta": {
+      "title": "ZICTA",
+      "description": "Zambia Information and Communications Technology Authority"
+    },
+    "cyberAgency": {
+      "title": "Zambia Cyber Security Agency",
+      "description": "Ichili chakupanganya cyber security mu nkoko"
+    },
+    "lawEnforcement": {
+      "title": "Abafilabombela",
+      "description": "Zambia Police Service na ama special units"
+    },
+    "getInTouch": "Twakobanyanya",
+    "contactDescription": "Nga mulefwaya ukufwaya, ukubikila nangu ubufwilisho, tuteeni:",
+    "emailLabel": "Email:",
+    "phoneLabel": "Phone:",
+    "emergencyNote": "Emyangalala? Iteni 999 ukupata ubufwilisho nomba"
+  },
+  "footer": {
+    "tagline": "Ukutungulula abantu ba mu Zambia ukulwisha ububi bwa pa intaneti ukufumya mu kwishiba no kubomba.",
+    "quickLinks": "Ama Link ya Kutantika",
+    "resources": "Ifyakubomfya",
+    "contact": "Tuteeni",
+    "cyberGuide": "Ulupapulo lwa Chitendele pa Intaneti",
+    "prevention": "Ifyakulanganya",
+    "legalRights": "Amalelo Yenu",
+    "faq": "Imibuusho ya Kambo",
+    "emergencyContact": "Emyangalala: 999",
+    "email": "pepa@cybertap.zm",
+    "rights": "© 2024 CYBER-TAP. Amalelo yonse yasungwa.",
+    "privacy": "Imitelo ya Privacy",
+    "terms": "Ifyakwikala"
+  }
+}

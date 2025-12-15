@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "Kunyumba",
+    "learn": "Phunzirani",
+    "report": "Nenani",
+    "about": "Zatife",
+    "reportIncident": "Nenani Vuto",
+    "selectLanguage": "Sankhani Chilankhulo"
+  },
+  "languages": {
+    "en": "Chingelezi",
+    "bem": "Chibemba",
+    "nya": "Chinyanja",
+    "toi": "Chitonga"
+  },
+  "hero": {
+    "title": "Nenani Umbanda wa pa Intaneti mu Zambia",
+    "subtitle": "Mawu anu ndofunika pothana ndi umbanda wa pa intaneti. Nenani zochitika motetezeka komanso mobisika.",
+    "reportNow": "Nenani Tsopano",
+    "learnMore": "Phunzirani Zambiri",
+    "stats": {
+      "incidents": "Zochitika Zonenedwa",
+      "awareness": "Kudziwa",
+      "response": "Nthawi Yoyankha"
+    }
+  },
+  "whyReport": {
+    "title": "Nchifukwa Chiyani Nenani Umbanda wa pa Intaneti?",
+    "subtitle": "Malipoti anu amathandiza pothana ndi umbanda wa pa intaneti",
+    "protectOthers": {
+      "title": "Tetezani Ena",
+      "description": "Malipoti anu amathandiza kupewa kuti zigawenga zizunze anthu ena ndipo zimathandiza kupanga malo otetezeka pa intaneti kwa anthu onse aku Zambia."
+    },
+    "trackPatterns": {
+      "title": "Tsatirani Njira",
+      "description": "Zochitika zonenedwa zimathandiza akuluakulu kuzindikira njira za umbanda, kutsata magulu azigawenga ndikupereka zipangizo moyenera."
+    },
+    "strengthenLaws": {
+      "title": "Limbitsani Malamulo",
+      "description": "Zambiri zochokera ku malipoti zimathandiza kupanga malamulo ndipo zimathandiza kulimbikitsa chitetezo cha pa intaneti ku Zambia."
+    }
+  },
+  "cybercrimeTypes": {
+    "title": "Mitundu ya Umbanda wa pa Intaneti",
+    "subtitle": "Zindikirani zoopsa kuti mudzileteze",
+    "onlineScams": {
+      "title": "Zachinyengo pa Intaneti",
+      "description": "Njira zachinyengo kudzera mu email, social media, kapena ma website achinyengo opangidwa kuba ndalama kapena zambiri za inu."
+    },
+    "identityTheft": {
+      "title": "Kuba Dzina",
+      "description": "Kugwiritsa ntchito zambiri zanu mosaloledwa kuchita zachinyengo m'dzina lanu."
+    },
+    "cyberBullying": {
+      "title": "Kuzunza pa Intaneti",
+      "description": "Kugwiritsa ntchito malo a pa intaneti kuzunza, kuwopseza kapena kuopsa anthu, kuwapangitsa kukhala ndi nkhawa."
+    },
+    "dataBreaches": {
+      "title": "Kuphulika kwa Zambiri",
+      "description": "Kulowa mwachinyengo ku zambiri zobisika zosungidwa ndi mabungwe kapena pa zida zanu."
+    },
+    "mobileMoneyFraud": {
+      "title": "Chinyengo cha Mobile Money",
+      "description": "Zachinyengo zomwe zimalimbana ndi ma service a mobile money monga Airtel Money ndi MTN, kuphatikiza ma transaction achinyengo ndi SIM swap."
+    },
+    "socialMediaFraud": {
+      "title": "Chinyengo cha Social Media",
+      "description": "Zachinyengo pa malo monga Facebook ndi WhatsApp, kuphatikiza kudziyesa kukhala wina ndi mapulani achinyengo a ndalama."
+    }
+  },
+  "quickActions": {
+    "title": "Chitani Kanthu Tsopano",
+    "subtitle": "Kaya mwakhala ozunzidwa kapena mukufuna kuphunzira zambiri, tili pano kuthandiza",
+    "victimized": {
+      "title": "Ndazunzidwa",
+      "description": "Nenani vuto la umbanda wa pa intaneti nthawi yomweyo ndipo mulandire chithandizo",
+      "button": "Nenani Tsopano"
+    },
+    "learnProtect": {
+      "title": "Phunzirani & Tetezekani",
+      "description": "Landilani zophunzira ndi malangizo opewa mavuto",
+      "button": "Phunzirani Zambiri"
+    }
+  },
+  "emergency": {
+    "title": "Mwadzidzidzi?",
+    "description": "Ngati muli pachiwopsezo chochitika tsopano, chonde itanani apolisi",
+    "button": "Itanani 999 Tsopano"
+  },
+  "footer": {
+    "tagline": "Kupatsa mphamvu anthu aku Zambia kuthana ndi umbanda wa pa intaneti kudzera mu kudziwa ndi kuchita kanthu.",
+    "quickLinks": "Maulalo Othamanga",
+    "resources": "Zothandiza",
+    "contact": "Tikumanani",
+    "cyberGuide": "Kalozera wa Chitetezo pa Intaneti",
+    "prevention": "Malangizo Opewera",
+    "legalRights": "Ufulu Wanu wa Chilamulo",
+    "faq": "Mafunso Ofunikira",
+    "emergencyContact": "Mwadzidzidzi: 999",
+    "email": "nena@cybertap.zm",
+    "rights": "© 2024 CYBER-TAP. Ufulu wonse wosungidwa.",
+    "privacy": "Mfundo za Chinsinsi",
+    "terms": "Malamulo Otumikira"
+  }
+}

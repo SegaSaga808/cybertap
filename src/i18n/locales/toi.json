@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "home": "Kumuunda",
+    "learn": "Zyiiya",
+    "report": "Peega",
+    "about": "Aatweebo",
+    "reportIncident": "Peega Nzila",
+    "selectLanguage": "Sala Lulimi"
+  },
+  "languages": {
+    "en": "Ciingilisi",
+    "bem": "Cibemba",
+    "nya": "Cinyanja",
+    "toi": "Citonga"
+  },
+  "hero": {
+    "title": "Pega Mubotu wa pa Intaneti mu Zambia",
+    "subtitle": "Jwi lyako litonda mu kulwisya mubotu wa pa intaneti. Peega zintu zicitika kakutendekede akakubisigwa.",
+    "reportNow": "Peega Lino",
+    "learnMore": "Zyiiya Zyingi",
+    "stats": {
+      "incidents": "Zintu Zipegide",
+      "awareness": "Kuziba",
+      "response": "Cindi Cakundana"
+    }
+  },
+  "whyReport": {
+    "title": "Nkaambo Nzi Mupega Mubotu wa pa Intaneti?",
+    "subtitle": "Mapeego aako atonda mu kulwisya mubotu wa pa intaneti",
+    "protectOthers": {
+      "title": "Komya Bamwi",
+      "description": "Mapeego aako atonda mu kupemya babotu kuti batazuni bamwi akupanga nzila zitendekede zya pa intaneti kuli bantu boonse ba mu Zambia."
+    },
+    "trackPatterns": {
+      "title": "Cenjela Nzila",
+      "description": "Zintu zipegide zyatonda basyomene kuziba minzila yamubotu, kutobela masikombwa ababotu akupa zipegwa zyoonzya."
+    },
+    "strengthenLaws": {
+      "title": "Komya Myelo",
+      "description": "Zintu zyizwa kumapeego zyatonda kupanga myelo akupa nguzu myelo ya cyber security mu Zambia."
+    }
+  },
+  "cybercrimeTypes": {
+    "title": "Minsyobo yamubotu wa pa Intaneti",
+    "subtitle": "Lemvwisisisya mapenzi kuti ulikozye",
+    "onlineScams": {
+      "title": "Buloongo bwa pa Intaneti",
+      "description": "Minzila yabuloongo kumaana mu email, social media, na ama website abuloongo apangidwe kwiiba mali na zintu zyako."
+    },
+    "identityTheft": {
+      "title": "Kwiiba Zina",
+      "description": "Kusyomesya zintu zyako kutamwidwe kulwisya buloongo mu zina lyako."
+    },
+    "cyberBullying": {
+      "title": "Kuzunyigwa pa Intaneti",
+      "description": "Kusyomesya nzila zya pa intaneti kuzunyigwa, kutatika na kumubiiziisya bantu, kubacitila kukoomoka."
+    },
+    "dataBreaches": {
+      "title": "Kupulika kwazintu",
+      "description": "Kunjila kutamwidwe muzintu zyacinkubisigwa zyabikilwa amasikombwa na pamatulusi aako."
+    },
+    "mobileMoneyFraud": {
+      "title": "Buloongo bwa Mobile Money",
+      "description": "Buloongo butobela masevisi a mobile money mbuli Airtel Money a MTN, kubikkila matilanzekiseni abuloongo a SIM swap."
+    },
+    "socialMediaFraud": {
+      "title": "Buloongo bwa Social Media",
+      "description": "Buloongo pa nzila mbuli Facebook a WhatsApp, kubikkila kuliyeeyeta kuba umwi a minzila yabuloongo yama investment."
+    }
+  },
+  "quickActions": {
+    "title": "Cita Lino",
+    "subtitle": "Na wazunyigwa na ulayanda kwiiya zyingi, tuli aano kutanga",
+    "victimized": {
+      "title": "Ndazunyigwa",
+      "description": "Peega nzila yamubotu wa pa intaneti lino akutambula lubazu",
+      "button": "Peega Lino"
+    },
+    "learnProtect": {
+      "title": "Zyiiya & Likomye",
+      "description": "Tambula zyakuzyiiya aminzila yakuzemya mapenzi",
+      "button": "Zyiiya Zyingi"
+    }
+  },
+  "emergency": {
+    "title": "Ciyeeyo?",
+    "description": "Na uli mupenzi lino ino, kumbotwe wakongolola basyomene bamumuunda",
+    "button": "Itana 999 Lino"
+  },
+  "footer": {
+    "tagline": "Kupa nguzu bantu ba mu Zambia kulwisya mubotu wa pa intaneti kumaana mukuziba akucita.",
+    "quickLinks": "Matalolelo Alyanguzu",
+    "resources": "Zyakutanga",
+    "contact": "Twakobanyanya",
+    "cyberGuide": "Bukamutondo bwakutendekeda pa Intaneti",
+    "prevention": "Minzila yakuzemya",
+    "legalRights": "Malongelo aako aaMyelo",
+    "faq": "Mibuuzyo Yatonda",
+    "emergencyContact": "Ciyeeyo: 999",
+    "email": "peega@cybertap.zm",
+    "rights": "© 2024 CYBER-TAP. Malongelo oonse asuungidwe.",
+    "privacy": "Myelo yakubisigwa",
+    "terms": "Myelo yakubelesyegwa"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "report": "Report",
+    "about": "About",
+    "reportIncident": "Report Incident",
+    "selectLanguage": "Select Language"
+  },
+  "auth": {
+    "welcome": "Welcome to CYBER-TAP",
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "signingIn": "Signing in...",
+    "creatingAccount": "Creating account...",
+    "backToHome": "Back to Home"
+  },
+  "home": {
+    "reportedIncidents": "Reported Incidents",
+    "activeUsers": "Active Users",
+    "casesResolved": "Cases Resolved",
+    "awarenessGrowth": "Awareness Growth",
+    "statistics": "Platform Statistics",
+    "statisticsDesc": "Real-time data on cybercrime reports and awareness in Zambia"
+  },
+  "profile": {
+    "memberSince": "Member since",
+    "logout": "Logout",
+    "myIncidents": "My Incidents",
+    "settings": "Settings",
+    "noIncidents": "You haven't reported any incidents yet",
+    "type": "Type",
+    "status": {
+      "resolved": "Resolved",
+      "investigating": "Investigating",
+      "pending": "Pending"
+    },
+    "accountSettings": "Account Settings",
+    "accountSettingsDesc": "Manage your personal information",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "editProfile": "Edit Profile",
+    "saveChanges": "Save Changes",
+    "cancel": "Cancel"
+  },
+  "languages": {
+    "en": "English",
+    "bem": "Bemba",
+    "nya": "Nyanja",
+    "toi": "Tonga"
+  },
+  "hero": {
+    "title": "Report Cybercrime in Zambia",
+    "subtitle": "Your voice matters in the fight against digital crime. Report incidents safely and anonymously.",
+    "getStarted": "Get Started",
+    "reportNow": "Report Now",
+    "learnMore": "Learn More",
+    "stats": {
+      "incidents": "Reported Incidents",
+      "awareness": "Awareness Rate",
+      "response": "Response Time"
+    }
+  },
+  "whyReport": {
+    "title": "Why Report Cybercrime?",
+    "subtitle": "Your report makes a difference in fighting digital crime",
+    "protectOthers": {
+      "title": "Protect Others",
+      "description": "Your report helps prevent criminals from victimizing others and contributes to building a safer digital community for all Zambians."
+    },
+    "trackPatterns": {
+      "title": "Track Patterns",
+      "description": "Reported incidents help authorities identify crime patterns, track criminal networks, and allocate resources effectively."
+    },
+    "strengthenLaws": {
+      "title": "Strengthen Laws",
+      "description": "Data from reports informs policy development and helps strengthen Zambia's cybersecurity framework and legal protections."
+    }
+  },
+  "cybercrimeTypes": {
+    "title": "Types of Cybercrime",
+    "subtitle": "Recognize the threats to protect yourself",
+    "onlineScams": {
+      "title": "Online Scams",
+      "description": "Fraudulent schemes via email, social media, or fake websites designed to steal money or personal information."
+    },
+    "identityTheft": {
+      "title": "Identity Theft",
+      "description": "Unauthorized use of your personal information to commit fraud or other crimes in your name."
+    },
+    "cyberBullying": {
+      "title": "Cyber Bullying",
+      "description": "Using digital platforms to harass, threaten, or intimidate individuals, causing emotional distress."
+    },
+    "dataBreaches": {
+      "title": "Data Breaches",
+      "description": "Unauthorized access to sensitive information stored by organizations or on personal devices."
+    },
+    "mobileMoneyFraud": {
+      "title": "Mobile Money Fraud",
+      "description": "Scams targeting mobile money services like Airtel Money and MTN, including fake transactions and SIM swaps."
+    },
+    "socialMediaFraud": {
+      "title": "Social Media Fraud",
+      "description": "Fraudulent activities on platforms like Facebook, WhatsApp, including impersonation and fake investment schemes."
+    }
+  },
+  "quickActions": {
+    "title": "Take Action Now",
+    "subtitle": "Whether you're a victim or want to learn more, we're here to help",
+    "victimized": {
+      "title": "I've Been Victimized",
+      "description": "Report a cybercrime incident immediately and get help",
+      "button": "Report Now"
+    },
+    "learnProtect": {
+      "title": "Learn & Protect",
+      "description": "Access educational resources and prevention tips",
+      "button": "Learn More"
+    }
+  },
+  "emergency": {
+    "title": "Emergency?",
+    "description": "If you're in immediate danger, please contact local authorities",
+    "button": "Call 999 Now"
+  },
+  "education": {
+    "title": "Cybercrime Education Center",
+    "subtitle": "Learn how to protect yourself from digital threats and stay safe online",
+    "tabs": {
+      "prevention": "Prevention Tips",
+      "types": "Cybercrime Types",
+      "rights": "Your Rights"
+    },
+    "prevention": {
+      "title": "How to Protect Yourself Online",
+      "subtitle": "Follow these essential security practices to stay safe",
+      "strongPasswords": {
+        "title": "Use Strong Passwords",
+        "description": "Create unique passwords for each account using a mix of letters, numbers, and symbols. Consider using a password manager."
+      },
+      "twoFactor": {
+        "title": "Enable Two-Factor Authentication",
+        "description": "Add an extra layer of security to your accounts by requiring a second form of verification."
+      },
+      "verifyLinks": {
+        "title": "Verify Before You Click",
+        "description": "Be cautious of suspicious links in emails, messages, or social media. Verify the sender before clicking."
+      },
+      "updateSoftware": {
+        "title": "Keep Software Updated",
+        "description": "Regularly update your devices, apps, and antivirus software to protect against latest threats."
+      },
+      "secureMoney": {
+        "title": "Secure Your Mobile Money",
+        "description": "Never share your PIN or OTP codes. Use biometric authentication when available."
+      },
+      "publicWifi": {
+        "title": "Be Wary of Public Wi-Fi",
+        "description": "Avoid accessing sensitive accounts on public networks. Use a VPN when necessary."
+      },
+      "warningTitle": "Warning Signs",
+      "warningDescription": "Be alert for unexpected password reset emails, suspicious account activity, or messages claiming urgent action is needed for your accounts."
+    },
+    "types": {
+      "mobileMoney": {
+        "title": "Mobile Money Fraud",
+        "description": "Criminals use various tactics to steal from mobile money accounts:",
+        "tactics": [
+          "SIM swap attacks to gain control of your number",
+          "Fake mobile money agents",
+          "Social engineering to trick you into sharing PINs",
+          "Phishing messages pretending to be from mobile money providers"
+        ]
+      },
+      "phishing": {
+        "title": "Phishing Attacks",
+        "description": "Phishing involves deceptive messages designed to steal your information:",
+        "tactics": [
+          "Fake emails from banks requesting account details",
+          "SMS messages with suspicious links",
+          "Fake websites mimicking legitimate services",
+          "Urgent messages claiming account problems"
+        ]
+      },
+      "onlineScams": {
+        "title": "Online Scams",
+        "description": "Common scams targeting Zambians include:",
+        "tactics": [
+          "Fake investment opportunities promising high returns",
+          "Romance scams on dating platforms",
+          "Employment scams requesting upfront fees",
+          "Fake lottery or prize winnings"
+        ]
+      },
+      "identityTheft": {
+        "title": "Identity Theft",
+        "description": "Criminals steal personal information to:",
+        "tactics": [
+          "Open fraudulent accounts in your name",
+          "Apply for loans or credit cards",
+          "Access your existing accounts",
+          "Commit crimes using your identity"
+        ]
+      }
+    },
+    "rights": {
+      "legalFramework": "Legal Framework",
+      "legalSubtitle": "Your rights under Zambian cybersecurity laws",
+      "cyberSecurityAct": {
+        "title": "Cyber Security Act No. 3 of 2025",
+        "description": "This act establishes the Zambia Cyber Security Agency and provides a framework for protecting critical information infrastructure, investigating cyber threats, and coordinating national cybersecurity efforts."
+      },
+      "cyberCrimesAct": {
+        "title": "Cyber Crimes Act No. 4 of 2025",
+        "description": "This act criminalizes various cyber offenses including unauthorized access to data, cyber fraud, identity theft, cyberbullying, and child exploitation online."
+      },
+      "victimRights": "Your Rights as a Victim",
+      "rightToReport": {
+        "title": "Right to Report",
+        "description": "You have the right to report any cybercrime incident to authorities without fear."
+      },
+      "rightToPrivacy": {
+        "title": "Right to Privacy",
+        "description": "Your personal information and identity can be protected during investigations."
+      },
+      "rightToProtection": {
+        "title": "Right to Protection",
+        "description": "Law enforcement will take action to protect you from further harm."
+      },
+      "rightToInformation": {
+        "title": "Right to Information",
+        "description": "You have the right to be informed about the progress of your case."
+      },
+      "needHelpTitle": "Need Help?",
+      "needHelpDescription": "If you've been a victim of cybercrime, report it immediately through our secure reporting system. The sooner you report, the better chance authorities have to investigate and prevent further incidents."
+    }
+  },
+  "report": {
+    "title": "Report a Cybercrime Incident",
+    "subtitle": "Your report helps protect others and brings criminals to justice",
+    "alertDescription": "All reports are encrypted and handled confidentially. You can choose to remain anonymous. In case of emergency, please contact local authorities immediately at 999.",
+    "formTitle": "Incident Report Form",
+    "formSubtitle": "Please provide as much detail as possible to help us investigate",
+    "anonymous": "Report anonymously (your identity will be protected)",
+    "yourInformation": "Your Information",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "nrc": "NRC Number (Optional)",
+    "crimeType": "Type of Cybercrime",
+    "selectCrimeType": "Select crime type",
+    "incidentDate": "Date of Incident",
+    "location": "Location (City/Town)",
+    "description": "Detailed Description",
+    "descriptionPlaceholder": "Please describe what happened, including dates, times, and any relevant details...",
+    "financialLoss": "Estimated Financial Loss (if any)",
+    "suspectInfo": "Suspect Information (if known)",
+    "suspectPlaceholder": "Phone numbers, usernames, email addresses, or any identifying information...",
+    "evidence": "Evidence (Screenshots, Documents)",
+    "uploadText": "Click to upload or drag and drop",
+    "uploadSubtext": "PNG, JPG, PDF up to 10MB",
+    "previousReport": "Have you reported this to any other authority?",
+    "selectOption": "Select option",
+    "submitButton": "Submit Report Securely",
+    "disclaimer": "By submitting this report, you confirm that the information provided is accurate to the best of your knowledge.",
+    "crimeTypes": {
+      "mobileFraud": "Mobile Money Fraud",
+      "phishing": "Phishing Attack",
+      "identityTheft": "Identity Theft",
+      "cyberbullying": "Cyberbullying",
+      "dataBreach": "Data Breach",
+      "onlineScam": "Online Scam",
+      "hacking": "Hacking/Unauthorized Access",
+      "other": "Other"
+    },
+    "previousReportOptions": {
+      "no": "No",
+      "police": "Yes - Police",
+      "zicta": "Yes - ZICTA",
+      "bank": "Yes - Bank/Financial Institution",
+      "other": "Yes - Other"
+    }
+  },
+  "about": {
+    "title": "About CYBER-TAP",
+    "subtitle": "Cybercrime Awareness and Reporting Application for Zambia",
+    "mission": "Our Mission",
+    "missionDescription": "To empower Zambian citizens with the knowledge and tools to protect themselves from cybercrime while providing a secure, accessible platform for reporting incidents and facilitating swift responses from relevant authorities.",
+    "whatIsCyberTap": "What is CYBER-TAP?",
+    "description1": "CYBER-TAP is a comprehensive digital platform designed to address the growing threat of cybercrime in Zambia. With the rapid adoption of mobile money services, social media, online banking, and e-commerce, Zambians face increasing exposure to digital threats such as phishing attacks, identity theft, mobile money fraud, and cyberbullying.",
+    "description2": "Our platform bridges the gap between citizens and cybercrime enforcement institutions by providing educational resources, secure reporting mechanisms, and integration with existing frameworks such as ZICTA and law enforcement agencies.",
+    "keyFeatures": "Key Features",
+    "features": {
+      "secureReporting": {
+        "title": "Secure Reporting System",
+        "description": "Submit cybercrime reports securely with optional anonymity. All reports are encrypted and handled with strict confidentiality."
+      },
+      "educational": {
+        "title": "Educational Resources",
+        "description": "Access comprehensive information about different types of cybercrimes, prevention tips, and best practices for digital safety."
+      },
+      "availability": {
+        "title": "24/7 Availability",
+        "description": "Report incidents and access resources anytime, anywhere through our mobile and web platforms."
+      },
+      "integration": {
+        "title": "Authority Integration",
+        "description": "Direct integration with ZICTA, Zambia Cyber Security Agency, and law enforcement for effective case handling and investigation."
+      }
+    },
+    "legalFramework": "Legal Framework",
+    "legalSubtitle": "CYBER-TAP operates in compliance with Zambian cybersecurity legislation",
+    "cyberSecurityAct": {
+      "title": "Cyber Security Act No. 3 of 2025",
+      "description": "This act establishes the Zambia Cyber Security Agency and provides a comprehensive framework for protecting critical information infrastructure, investigating cyber threats, and coordinating national cybersecurity efforts."
+    },
+    "cyberCrimesAct": {
+      "title": "Cyber Crimes Act No. 4 of 2025",
+      "description": "This act criminalizes a range of digital offenses including unauthorized data access, cyber extortion, identity-related crimes, cyberbullying, and online child exploitation. It provides the legal basis for prosecuting cybercriminals and protecting victims."
+    },
+    "partners": "Our Partners",
+    "partnersDescription": "CYBER-TAP works in collaboration with key institutions to combat cybercrime in Zambia",
+    "zicta": {
+      "title": "ZICTA",
+      "description": "Zambia Information and Communications Technology Authority"
+    },
+    "cyberAgency": {
+      "title": "Zambia Cyber Security Agency",
+      "description": "National cybersecurity coordination body"
+    },
+    "lawEnforcement": {
+      "title": "Law Enforcement",
+      "description": "Zambia Police Service and specialized units"
+    },
+    "getInTouch": "Get In Touch",
+    "contactDescription": "For inquiries, feedback, or support, please contact us:",
+    "emailLabel": "Email:",
+    "phoneLabel": "Phone:",
+    "emergencyNote": "Emergency? Call 999 for immediate assistance"
+  },
+  "footer": {
+    "tagline": "Empowering Zambians to fight cybercrime through awareness and action.",
+    "quickLinks": "Quick Links",
+    "resources": "Resources",
+    "contact": "Contact",
+    "cyberGuide": "Cyber Safety Guide",
+    "prevention": "Prevention Tips",
+    "legalRights": "Your Legal Rights",
+    "faq": "FAQ",
+    "emergencyContact": "Emergency: 999",
+    "email": "report@cybertap.zm",
+    "rights": "© 2024 CYBER-TAP. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
