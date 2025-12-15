@@ -39,6 +39,8 @@ const Auth = () => {
   // Login form state
   const [loginEmail, setLoginEmail] = useState("");
   const [loginPassword, setLoginPassword] = useState("");
+   const [loginEmailError, setLoginEmailError] = useState<string | null>(null);
+   const [loginPasswordError, setLoginPasswordError] = useState<string | null>(null);
 
   // Signup form state
   const [signupFirstName, setSignupFirstName] = useState("");
@@ -80,6 +82,25 @@ const Auth = () => {
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
+    setLoginEmailError(null);
+    setLoginPasswordError(null);
+
+    let hasError = false;
+
+    if (!loginEmail.trim()) {
+      setLoginEmailError("Email is required.");
+      hasError = true;
+    }
+
+    if (!loginPassword.trim()) {
+      setLoginPasswordError("Password is required.");
+      hasError = true;
+    }
+
+    if (hasError) {
+      return;
+    }
+
     setIsLoading(true);
     
     try {
@@ -219,10 +240,16 @@ const Auth = () => {
                       placeholder="name@example.com"
                       className="pl-9"
                       value={loginEmail}
-                      onChange={(e) => setLoginEmail(e.target.value)}
+                      onChange={(e) => {
+                        setLoginEmail(e.target.value);
+                        if (loginEmailError) setLoginEmailError(null);
+                      }}
                       required
                     />
                   </div>
+                  {loginEmailError && (
+                    <p className="mt-1 text-xs text-red-500">{loginEmailError}</p>
+                  )}
                 </div>
 
                 <div className="space-y-2">
@@ -235,7 +262,10 @@ const Auth = () => {
                       placeholder="••••••••"
                       className="pl-9 pr-9"
                       value={loginPassword}
-                      onChange={(e) => setLoginPassword(e.target.value)}
+                      onChange={(e) => {
+                        setLoginPassword(e.target.value);
+                        if (loginPasswordError) setLoginPasswordError(null);
+                      }}
                       required
                     />
                     <button
@@ -246,6 +276,9 @@ const Auth = () => {
                       {showPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                     </button>
                   </div>
+                  {loginPasswordError && (
+                    <p className="mt-1 text-xs text-red-500">{loginPasswordError}</p>
+                  )}
                 </div>
 
                 <Button type="submit" className="w-full" disabled={isLoading}>
